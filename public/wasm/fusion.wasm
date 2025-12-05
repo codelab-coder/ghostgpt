@@ -1,0 +1,3 @@
+// Placeholder for actual WASM binary
+// In production, compile from Rust/C++ source
+// For demo purposes, we use the TypeScript simulation in lib/wasm-fusion.ts

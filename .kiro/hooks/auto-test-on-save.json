@@ -1,0 +1,13 @@
+{
+  "name": "Auto-test on Save",
+  "description": "Automatically run type checking when TypeScript files are saved",
+  "trigger": {
+    "type": "onFileSave",
+    "filePattern": "**/*.{ts,tsx}"
+  },
+  "action": {
+    "type": "shellCommand",
+    "command": "npx tsc --noEmit"
+  },
+  "enabled": true
+}

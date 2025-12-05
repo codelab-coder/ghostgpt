@@ -1,0 +1,13 @@
+{
+  "name": "Generate Ghost Component",
+  "description": "Generate a new ghost-themed React component with proper styling",
+  "trigger": {
+    "type": "manual",
+    "buttonLabel": "👻 New Ghost Component"
+  },
+  "action": {
+    "type": "agentMessage",
+    "message": "Create a new ghost-themed React component. Follow these guidelines:\n- Use TypeScript with proper types\n- Include Framer Motion animations\n- Apply ghost theme colors (ghost-dark, ghost-purple, ghost-green, ghost-glow)\n- Add spooky-border and ghost-glow classes\n- Use functional component with hooks\n- Add JSDoc comments with theatrical tone\n- Export as default\n\nAsk me for the component name and purpose."
+  },
+  "enabled": true
+}
